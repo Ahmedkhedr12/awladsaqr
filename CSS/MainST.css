@@ -1,0 +1,275 @@
+html{background-color: #2e3440;     font-family: 'Aref Ruqaa', serif;
+scroll-behavior: smooth;
+}
+@font-face {
+
+	font-family: Ahmed;
+	src: url("Ahmed.ttf");
+}
+
+/*صوره المدرسه*/
+.blob{
+    position: relative;
+    animation: fade 5s;
+
+transform: scale(.8) ;
+top:120px ;
+left:0.4%;
+}   
+/*الخط الكبير*/
+.headd{
+    font-size: 90px;
+    position: absolute;
+    font-family: 'Blaka', cursive;
+    top: 40%;
+    left: 50%;
+    color: white;
+    animation: fade 5s;
+
+    text-shadow: 5px 5px  gray;
+}
+   /*الخط الصغير*/
+.texter{
+    position: absolute;
+    font-family: 'Blaka', cursive;
+    top: 50%;
+    left: 60%;
+    color: white;
+    animation: fade 5s;
+    text-shadow: 5px 5px gray;
+}
+
+/*الكى فريمز*/
+
+@keyframes fade {
+    0%{opacity: 0;}
+    100%{opacity: 1;}
+}
+@keyframes btns {
+    0%{transform: translateY(-100px);}
+    100%{transform: translateY(0px);}
+}
+
+
+/*ازرار الهيد */
+.button1{
+    left:25%;
+    animation: btns 2s;
+    position: absolute;
+}
+.button2{
+    left:50%;
+    animation: btns 3s;
+    position: absolute;
+
+}
+.button3{
+    left: 75%;
+    animation: btns 3.7s;
+    position: absolute;
+
+}
+
+/*زرار معرض الصور */
+.btn4{
+   border:solid #8A3FFC 2px;
+    color: #000000;
+    font-size: 1.3em;
+    font-weight: 600;
+    position: relative;
+    outline: none;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    height: 55px;
+    width: 160px;
+    left: 45%;
+  }
+
+  /*اوامر الهوفر*/
+.btn4:hover{
+    background-color: #8A3FFC;
+}
+.des-img:hover{
+    transform:scale(1.04) ; transition: transform .5s;
+}
+.des-img-l:hover{
+    transform:scale(1.04) ; transition: transform .5s;
+}
+
+
+/*حالات ازرار الهيد زى تم زيارته و لم يتم او تم الضغط */
+
+.button1:link { color:#ffffff; font-size:30px ; position: absolute; text-decoration:none;}
+.button1:visited { text-decoration: none; color:white;}
+.button1:active { text-decoration: none; }
+.button1:hover {color: #8A3FFC  ; transition:color 0.3s; text-decoration:none;}
+
+.button2:link { color:#ffffff; font-size:30px ; position: absolute; text-decoration:none;}
+.button2:visited { text-decoration: none; color:white;}
+.button2:active { text-decoration: none; }
+.button2:hover {color: #8A3FFC  ; transition:color 0.3s; text-decoration:none;}
+
+
+.button3:link { color:#ffffff; font-size:30px ; position: absolute; text-decoration:none;}
+.button3:visited { text-decoration: none; color:white;}
+.button3:active { text-decoration: none; }
+.button3:hover {color: #8A3FFC  ; transition:color 0.3s; text-decoration:none;}
+
+
+.btn4:link { color:white; font-size:30px ; position: absolute; text-decoration:none;}
+.btn4:visited { text-decoration: none; color:white;}
+.btn4:active { text-decoration: none; }
+
+
+
+/*لينك الفيسبوك */
+
+.fb{
+    transform: scale(.22);
+    position: relative;
+}
+/*زرار اهم الفعاليات*/
+
+.events{
+    font-family:  'Blaka', cursive;
+    color:white;
+  text-shadow: 5px 5px black;
+ 
+}
+
+/*صوره وصف الحدث الايمن */
+
+.des-img{
+
+    float: right;
+    width: 500px;
+    height: 350px;
+    border-radius: 5%;
+    margin-left: 40px;
+    margin-right: 30px;
+}
+/*وصف الحدث الايمن */
+.des{
+    direction: rtl;
+    color:rgb(0, 0, 0);
+    padding-top: 70px;
+   margin-left:200px;
+   left: 10px;
+   font-family: 'Cairo', sans-serif;
+   font-size: 20px; 
+   stroke: solid 3px #ffffff;
+}
+/*الديف بتاع الحدث الايمن اللى بيجمع صوره الحدث والوصف وتصميم الحدث */
+.events-div{
+    background-color:#8A3FFC;
+    float: left;
+    border-radius: 70px;
+    margin-left: 150px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+/*تصميم وصف الحدث الايمن */
+
+.des-text{
+   
+    width: 200px;
+    height: 100px;
+    left: 180px;
+ 
+}
+/*الديف بتاع الحدث الايسر اللى بيجمع صوره الحدث والوصف وتصميم الحدث */
+
+.events-div-l{
+    background-color:#8A3FFC;
+    float: left;
+    border-radius: 70px;
+    margin-right: 150px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+/*صوره وصف الحدث الايسر */
+
+.des-img-l{
+
+    float: left;
+    width: 500px;
+    height: 350px;
+    border-radius: 5%;
+    margin-left: 40px;
+    margin-right: 30px;
+}
+/*تصميم وصف الحدث الايسر */
+
+.des-text-l{
+    width: 200px;
+    height: 100px;
+    right: 180px;
+    position: absolute;
+}
+/*المنطقه السفلىَ اللى فيها معلومات*/
+
+.black-area{
+   
+   
+    background: #131212; 
+    box-shadow: #131212 0px 20px 20px 20px ;
+    text-align: center;
+    font-family: 'Cairo', sans-serif;
+}
+
+.-img{
+    top: -100px;
+    float: left;
+    width: 500px;
+    height: 350px;
+    border-radius: 5%;
+    margin-left: 40px;
+    margin-right: 30px;
+    position: relative;
+    direction: rtl;
+}
+/*الميديا كويريز */
+@media all and (max-width:760px){
+.blob{display:none;}
+.headd{left:20%; top:10px; text-align: center; font-size: 62px;margin-top: 70px; margin-bottom: 70px;} 
+.texter{left:35%; top:70px;  font-size: 50px; color: #8A3FFC    ;margin-top: 70px; margin-bottom: 70px;}
+.button1,.button2,.button3{scale:.8;}
+.button1{left:20px}
+.button2{left:200px}
+.events-div,.events-div-l{
+    float:none;
+    margin-left: 5px; margin-right: 5px;
+    
+}
+.des-img,.des-img-l{
+float: none;
+scale:.7;
+margin-left: 20px;
+margin-right: 20px;
+width: 700px;
+height: 400px;
+left:-25%;
+position: relative;
+}
+.des-text,.des-text-l{
+    left:132px;
+    position: relative;
+    top:-490px;
+    padding-top: 0px;
+}
+.fb{
+    margin-top:70px;
+
+}
+.des-text,.des-text-l{
+    right:100px;
+}
+.des{
+    text-align: center;
+    left: -14%;
+    position: relative;
+}
+
+}
+
